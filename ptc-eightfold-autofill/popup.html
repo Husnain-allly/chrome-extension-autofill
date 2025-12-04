@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PTC Autofill</title>
+    <style>
+      body{font-family: Arial, sans-serif;min-width:300px;padding:12px}
+      label{display:block;margin-top:8px}
+      button{margin-top:10px;padding:8px 12px}
+      input[type=file]{display:block}
+      .small{font-size:12px;color:#444}
+    </style>
+  </head>
+  <body>
+    <h3>PTC Eightfold Autofill</h3>
+    <div class="small">Upload your test-data.json and optionally resume/cover files below.</div>
+
+    <label>test-data.json <input id="jsonFile" type="file" accept="application/json"/></label>
+    <label>Resume (PDF/DOCX) <input id="resumeFile" type="file" accept=".pdf,.doc,.docx"/></label>
+    <label>Cover Letter (optional) <input id="coverFile" type="file" accept=".pdf,.doc,.docx"/></label>
+
+    <button id="saveBtn">Save to extension</button>
+    <button id="autofillBtn">Run autofill on current tab</button>
+    <div id="status" class="small"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
